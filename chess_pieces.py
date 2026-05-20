@@ -1,13 +1,7 @@
 """
+
 chess_pieces.py  –  Piece image loader.
 
-Loads PNG files from assets/pieces/ named:
-  white_king.png  white_queen.png  white_rook.png
-  white_bishop.png  white_knight.png  white_pawn.png
-  black_king.png  black_queen.png  ...
-
-All images are loaded and scaled ONCE at startup via preload_all().
-Never rescaled during gameplay – no blurring or performance cost.
 """
 import os
 import pygame
